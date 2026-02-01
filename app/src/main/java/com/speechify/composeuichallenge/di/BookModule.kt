@@ -20,7 +20,6 @@ interface BookModule {
 
     @Binds
     fun bindViewModel(
-        booksRepository: BooksRepository,
         implementation: ViewmodelImpl
     ): ViewModel
 }

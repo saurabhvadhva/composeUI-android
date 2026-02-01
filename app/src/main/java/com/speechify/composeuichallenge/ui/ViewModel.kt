@@ -14,4 +14,5 @@ interface ViewModel {
 
     suspend fun getBooks()
     suspend fun getBookDetails(bookId: String)
+    suspend fun searchBook(search: String)
 }
