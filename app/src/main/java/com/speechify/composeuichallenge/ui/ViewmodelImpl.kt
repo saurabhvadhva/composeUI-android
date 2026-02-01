@@ -22,6 +22,7 @@ class ViewmodelImpl @Inject constructor(
     }
 
     override suspend fun searchBook(search: String) {
+        _route.emit(ViewModel.Route.Loading)
         _route.emit(ViewModel.Route.BookList(bookList = bookRepository.searchBook(search)))
     }
 }

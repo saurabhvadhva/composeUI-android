@@ -82,7 +82,7 @@ fun BookDetailsScreen(
                 contentDescription = "Image",
                 modifier = Modifier
                     .fillMaxWidth()
-                    .aspectRatio(3f / 4f),
+                    .aspectRatio(1f / 1f),
                 contentScale = ContentScale.Crop
             )
             Spacer(modifier = Modifier.padding(8.dp))
